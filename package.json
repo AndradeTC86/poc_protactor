@@ -1,0 +1,24 @@
+{
+  "name": "poc_protractor",
+  "version": "1.0.0",
+  "description": "POC para estudo do framework de automação de testes Protractor",
+  "main": "index.js",
+  "scripts": {
+    "test": "protractor conf/protractor.conf.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndradeTC86/poc_protractor.git"
+  },
+  "author": "thiago.andrade",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndradeTC86/poc_protractor/issues"
+  },
+  "homepage": "https://github.com/AndradeTC86/poc_protractor#readme",
+  "dependencies": {
+    "chromedriver": "^139.0.2",
+    "jasmine": "^5.9.0",
+    "protractor": "^7.0.0"
+  }
+}
